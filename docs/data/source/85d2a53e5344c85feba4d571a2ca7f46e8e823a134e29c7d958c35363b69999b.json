@@ -1,0 +1,1 @@
+{"source":"#pragma once\n\nnamespace efi {\n\ntemplate <int TNum, int TDenom = 1>\nstruct ratio {\n\tstatic constexpr int num = TNum;\n\tstatic constexpr int den = TDenom;\n\n\t// A ratio type representing the reciprocal of this type.\n\tusing recip = ratio<den, num>;\n\n\tstatic constexpr float asFloat() {\n\t\treturn (float)num / den;\n\t}\n};\n\n} // namespace efi\n"}

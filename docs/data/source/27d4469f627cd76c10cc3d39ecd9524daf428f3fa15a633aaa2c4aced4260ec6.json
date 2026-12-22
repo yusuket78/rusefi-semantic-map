@@ -1,0 +1,1 @@
+{"source":"#pragma once\n\nclass TriggerWaveform;\n\nvoid initialize60_2_2_Renault_F(TriggerWaveform *s);"}

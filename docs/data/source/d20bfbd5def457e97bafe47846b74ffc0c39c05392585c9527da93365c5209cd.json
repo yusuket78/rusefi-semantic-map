@@ -1,0 +1,1 @@
+{"source":"#include \"pch.h\"\n#include \"example_module.h\"\n\nvoid ExampleModule::onSlowCallback(){\n    liveDataExampleField = 8;\n};"}

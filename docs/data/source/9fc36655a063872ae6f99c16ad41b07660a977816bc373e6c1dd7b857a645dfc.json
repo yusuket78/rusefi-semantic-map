@@ -1,0 +1,1 @@
+{"source":"//\n// Created by kifir on 12/20/24.\n//\n\n#include \"pch.h\"\n\n#include \"functional_sensor_base.h\"\n\nFunctionalSensorBase::FunctionalSensorBase(const SensorType type, const efidur_t timeoutPeriod)\n\t: StoredValueSensor(type, timeoutPeriod) {\n}\n"}

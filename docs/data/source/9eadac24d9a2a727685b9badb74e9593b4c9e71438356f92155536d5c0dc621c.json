@@ -1,0 +1,1 @@
+{"source":"/**\n * @file    storage_mfs.h\n * @brief\n *\n * @date Jan 3, 2025\n * @author Andrey Gusakov\n */\n\n#pragma once\n\n#include \"storage.h\"\n\nbool initStorageMfs();\n"}

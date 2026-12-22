@@ -1,0 +1,1 @@
+{"source":"#pragma once\n\n#include \"airmass.h\"\n\nclass LuaAirmass final : public AirmassModelBase {\npublic:\n\tAirmassResult getAirmass(float /*rpm*/, bool /*postState*/) override {\n\t\treturn m_airmass;\n\t}\n\n\tvoid setAirmass(AirmassResult airmass) {\n\t\tm_airmass = airmass;\n\t}\n\nprivate:\n\tAirmassResult m_airmass;\n};\n"}

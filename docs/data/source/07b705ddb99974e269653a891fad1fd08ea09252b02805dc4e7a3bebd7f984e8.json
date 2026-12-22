@@ -1,0 +1,1 @@
+{"source":"/*\n * @file ford_1995_inline_6.h\n *\n * @date Feb 12, 2014\n * @author Andrey Belomutskiy, (c) 2012-2020\n */\n\n#pragma once\n\n#include \"engine_configuration.h\"\n\n// technical debt? weird number but unit tests currently depend on it\n#define FORD_INLINE_DWELL 0.5\n\nvoid setFordInline6();\n"}

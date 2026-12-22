@@ -1,0 +1,1 @@
+{"source":"#include \"pch.h\"\n\n#include \"rusefi_lua.h\"\n#include \"lua_hooks.h\"\n\n#if !defined(STM32F4) && EFI_CAN_SUPPORT\n\n#endif // !defined(STM32F4) && EFI_CAN_SUPPORT\n\nvoid configureRusefiLuaHooksExt(lua_State*) {\n#if !defined(STM32F4) && EFI_CAN_SUPPORT\n\n\n#endif // !defined(STM32F4) && EFI_CAN_SUPPORT\n\n}\n"}

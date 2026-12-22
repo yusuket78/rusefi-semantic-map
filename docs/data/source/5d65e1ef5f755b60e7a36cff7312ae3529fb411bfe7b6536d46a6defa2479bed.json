@@ -1,0 +1,1 @@
+{"source":"/**\n * @file\tford_aspire.h\n * @brief\t1996 Ford Aspire default engine configuration\n *\n * @date Aug 30, 2013\n * @author Andrey Belomutskiy, (c) 2012-2020\n *\n * http://rusefi.com/forum/viewtopic.php?t=375\n *\n */\n\n#pragma once\n\n#include \"engine_configuration.h\"\n\nvoid setFordAspireEngineConfiguration();\n"}

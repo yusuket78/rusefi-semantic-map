@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b3d">
+  <title>Semantic Map — ソースコード検索</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./search.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon" aria-hidden="true">&lt;/&gt;</span>
+      <div><h1>Semantic Map</h1><span class="brand-sub">ソースコード検索</span></div>
+    </div>
+    <span id="repository" class="repository">読み込み中</span>
+    <a class="license-link" href="./source-license.txt" target="_blank" rel="noopener">ライセンス</a>
+  </header>
+  <main>
+    <section class="search-panel" aria-label="検索">
+      <div class="heading">
+        <h2>機能・関数名・ファイル名で検索</h2>
+        <div id="summary" class="summary" aria-live="polite"></div>
+      </div>
+      <form id="search-form" role="search" class="search-form">
+        <div class="search-input">
+          <span class="magnifier" aria-hidden="true"></span>
+          <input id="query" type="search" placeholder="例　燃料噴射、回転数、injector" aria-label="検索キーワード" autocomplete="off" spellcheck="false">
+          <kbd aria-hidden="true">/</kbd>
+        </div>
+        <button class="primary" type="submit">検索</button>
+      </form>
+      <div class="popular"><span>よく使われるタグ</span><div id="popular-tags" class="chips"></div></div>
+    </section>
+    <section class="workspace" aria-label="検索結果とソースコード">
+      <aside class="results-panel">
+        <div class="filters">
+          <label>種類<select id="kind"><option value="">すべての種類</option></select></label>
+          <label>ディレクトリ<select id="directory"><option value="">すべてのディレクトリ</option></select></label>
+        </div>
+        <div class="results-heading"><h2>検索結果</h2><span id="result-count" role="status">読み込み中…</span></div>
+        <div id="results" class="results"></div>
+        <div id="pagination" class="pagination" hidden>
+          <button type="button" id="previous" class="secondary">前へ</button>
+          <span id="page-number"></span>
+          <button type="button" id="next" class="secondary">次へ</button>
+        </div>
+      </aside>
+      <article class="detail-panel" aria-label="シンボル詳細">
+        <div id="detail-empty" class="detail-empty">
+          <span class="empty-icon" aria-hidden="true">{ }</span>
+          <h2>検索結果を選択</h2>
+          <p>関数や型の定義、タグ、ソースコードを表示します。</p>
+        </div>
+        <div id="detail" hidden>
+          <div class="detail-header">
+            <div class="detail-label"><span id="symbol-kind" class="kind"></span><span id="symbol-scope"></span></div>
+            <h2 id="symbol-name"></h2>
+            <div class="file-location"><span id="file-path"></span><span id="line-range"></span></div>
+            <div id="symbol-tags" class="chips detail-tags"></div>
+          </div>
+          <section class="code-section" aria-label="ソースコード">
+            <div class="code-toolbar">
+              <div class="segmented" aria-label="表示範囲">
+                <button type="button" id="show-symbol" aria-pressed="true">該当箇所</button>
+                <button type="button" id="show-file" aria-pressed="false">ファイル全体</button>
+              </div>
+              <div class="code-actions">
+                <button type="button" id="copy-code" class="secondary" disabled>コードをコピー</button>
+                <button type="button" id="copy-link" class="secondary">リンクをコピー</button>
+              </div>
+            </div>
+            <div id="code-status" role="status"></div>
+            <div id="code-view" class="code-view" tabindex="0" aria-label="行番号付きソースコード"></div>
+          </section>
+          <section id="related-section" class="related" hidden>
+            <h3>関連するシンボル</h3><div id="related"></div>
+          </section>
+        </div>
+      </article>
+    </section>
+    <footer><span id="data-note"></span><a href="./source-license.txt" target="_blank" rel="noopener">ソースコードのライセンス</a></footer>
+  </main>
+  <noscript>検索にはJavaScriptを有効にしてください。</noscript>
+</body>
+</html>

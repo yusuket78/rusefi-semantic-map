@@ -1,0 +1,1 @@
+{"source":"/*\n * @file GY6_139QMB.h\n *\n * @date 13 Feb 2014\n * @author rus084\n * @author Andrey Belomutskiy, (c) 2012-2020\n */\n\n#pragma once\n#include \"engine_configuration.h\"\n\n// used by unit tests\n#define Gy6139_globalTriggerAngleOffset 45\n\nvoid setGy6139qmbDefaultEngineConfiguration();\n\n"}

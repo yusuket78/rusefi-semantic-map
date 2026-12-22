@@ -1,0 +1,1 @@
+{"source":"// can_dash_haltech.h\n\n#pragma once\n\n#include \"can.h\"\n\nvoid canDashboardHaltech(CanCycle cycle);\n"}

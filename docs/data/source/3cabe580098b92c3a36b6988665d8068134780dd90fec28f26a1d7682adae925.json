@@ -1,0 +1,1 @@
+{"source":"/**\n * @file    storage_flash.h\n * @brief   Storage interface to internal MCU flash header\n *\n * @date Sep 19, 2013\n * @author Andrey Belomutskiy, (c) 2012-2025\n */\n\n#pragma once\n\nbool initStorageFlash();\n"}

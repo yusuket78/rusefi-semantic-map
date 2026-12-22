@@ -1,0 +1,1 @@
+{"source":"/*\n * @file mazda_miata_na8.h\n *\n * @date Jan 31, 2018\n * @author Andrey Belomutskiy, (c) 2012-2020\n */\n\n#pragma once\n\n#include \"engine_configuration.h\"\n\nvoid setMazdaMiata96();\n"}

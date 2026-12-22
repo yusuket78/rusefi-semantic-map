@@ -1,0 +1,1 @@
+{"source":"/*\n * gm_ls_4.h\n *\n */\n\n#pragma once\n\n#include \"engine_configuration.h\"\n\n// set engine_type 27\nvoid setGmLs4();\n"}

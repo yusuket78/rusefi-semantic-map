@@ -1,0 +1,1 @@
+{"source":"/*\n * runtime_state.h\n *\n *  Created on: Jan 31, 2021\n * @author Andrey Belomutskiy, (c) 2012-2021\n */\n\n#pragma once\n\nvoid resetMaxValues();\nvoid printRuntimeStats();\n"}

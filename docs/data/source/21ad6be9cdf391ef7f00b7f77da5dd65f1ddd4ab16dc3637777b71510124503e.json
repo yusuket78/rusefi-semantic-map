@@ -1,0 +1,1 @@
+{"source":"#include \"pch.h\"\n\nvoid setToyota1NZFE() {\n    engineConfiguration->ignitionMode = IM_INDIVIDUAL_COILS;\n    engineConfiguration->displacement = 1.5;\n    engineConfiguration->globalTriggerAngleOffset = 230.0;\n    engineConfiguration->vvtMode[0] = VVT_TOYOTA_4_1;\n    engineConfiguration->vvtOffsets[0] = 316.0;\n}\n"}

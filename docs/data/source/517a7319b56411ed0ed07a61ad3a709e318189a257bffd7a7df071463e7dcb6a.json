@@ -1,0 +1,1 @@
+{"source":"//\n// Created by kifir on 8/23/24.\n//\n\n#include \"hysteresis.h\"\n\nbool Hysteresis::test(const bool risingCondition, const bool fallingCondition) {\n    if (risingCondition) {\n        m_state = true;\n    } else if (fallingCondition) {\n        m_state = false;\n    }\n\n    return m_state;\n}"}

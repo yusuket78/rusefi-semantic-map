@@ -1,0 +1,1 @@
+{"source":"/*\n * @file hyundai.h\n *\n * @date Oct 11, 2021\n * @author Andrey Belomutskiy, (c) 2012-2021\n */\n\n#pragma once\n\nvoid setGenesisCoupeBK1();\nvoid setGenesisCoupeBK2();\n\nvoid setHyundaiPb();\nvoid cannedPbTables();\n"}

@@ -1,0 +1,1 @@
+{"source":"#pragma once\n\nvoid estimateTorqueTable();\n\n/**\n * Interpolate indicated torque in Nm from the configured page 4 table.\n * torqueLoadBins must contain MAP in kPa; torqueRpmBins contain RPM.\n * Inputs outside the axes use the nearest table edge.\n */\nfloat getIndicatedTorque(float map, float rpm);\n"}

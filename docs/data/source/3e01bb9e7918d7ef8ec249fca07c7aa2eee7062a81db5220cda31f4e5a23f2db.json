@@ -1,0 +1,1 @@
+{"source":"#pragma once\n\n#if EFI_PROD_CODE && HAL_USE_EEPROM\n#ifndef EE_PAGE_SIZE\n#define EE_PAGE_SIZE 32\n#endif\n\n#ifndef EE_SIZE\n#define EE_SIZE 4096\n#endif\n\n#ifndef EE_U2CD\n#define EE_U2CD I2CD3\n#endif\n\nstruct odometer_state {\n\tint totalMeters;\n\tint crc;\n};\n\n#endif\n"}

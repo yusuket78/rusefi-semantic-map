@@ -1,0 +1,1 @@
+{"source":"/*\n * @file configurationWizard.h\n *\n * @date: nov 11, 2025\n * @author FDSoftware\n */\n\n#pragma once\n\nclass ConfigurationWizard {\npublic:\n    static void onConfigOnStartUpOrBurn(bool isRunningOnBurn);\n    static void onSlowCallback();\n};\n\nvoid vinStrategy(bool isRunningOnBurn);\nvoid vinStrategyOnSlowCallback();\n"}

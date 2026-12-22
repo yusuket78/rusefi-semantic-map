@@ -1,0 +1,1 @@
+{"source":"/**\n * @file\trusefi.h\n *\n * @date Dec 25, 2013\n * @author Andrey Belomutskiy, (c) 2012-2020\n */\n\n#pragma once\n\n__NO_RETURN void runRusEfi();\n__NO_RETURN void rebootNow();\n\nvoid preHalInit();\n"}

@@ -1,0 +1,1 @@
+{"source":"/**\n * @file writer.h\n */\n\n#pragma once\n\n#include <cstdint>\n\nstruct Writer {\n\tvirtual size_t write(const char* buffer, size_t count) = 0;\n\tvirtual size_t flush() = 0;\n};\n"}

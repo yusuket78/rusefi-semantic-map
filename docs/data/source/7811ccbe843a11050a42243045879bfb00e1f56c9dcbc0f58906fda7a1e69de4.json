@@ -1,0 +1,1 @@
+{"source":"/*\n * lua_hooks_util.h\n *\n *  Created on: Nov 2, 2021\n *      Author: rusefi\n */\n\n#pragma once\n\n#include \"rusefi_lua.h\"\n#include \"lua_hooks_registry.h\"\n\nvoid configureRusefiLuaUtilHooks(lua_State* l);\nvoid enumerateRusefiLuaUtilHooks(LuaHookRegistry& hooks);\n"}

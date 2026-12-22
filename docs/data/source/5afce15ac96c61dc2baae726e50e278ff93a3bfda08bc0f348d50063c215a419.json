@@ -1,0 +1,1 @@
+{"source":"#pragma once\n\n#include \"sensor_converter_func.h\"\n\nstruct IdentityFunction : public SensorConverter {\n\tSensorResult convert(float raw) const {\n\t\treturn raw;\n\t}\n\n\tvoid showInfo(float testRawValue) const;\n};\n\nextern IdentityFunction identityFunction;\n"}

@@ -1,0 +1,1 @@
+{"source":"/**\n * @file\tsignature.h\n * @brief A special file which is recompiled every time the .ini file changes.\n *\n * @date Jul 2, 2020\n * @author andreika (c) 2020\n */\n\n\n#pragma once\n\nconst char *getTsSignature();\n"}

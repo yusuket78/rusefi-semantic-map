@@ -1,0 +1,1 @@
+{"source":"/*\n * @file mazda_miata_base_maps.h\n *\n * @date Aug 2, 2020\n * @author Andrey Belomutskiy, (c) 2012-2020\n */\n\n#pragma once\n\n#include \"global.h\"\n\nvoid miataNA_setCrankingCycleBins();\nvoid miataNA_setIacCoastingBins();\nvoid miataNA_setCltIdleCorrBins();\nvoid miataNA_setCltIdleRpmBins();\nvoid miataNA_setIgnitionTable();\n"}

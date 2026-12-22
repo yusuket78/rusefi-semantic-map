@@ -1,0 +1,1 @@
+{"source":"/**\n * @file\tconsole_io.h\n *\n * @date Dec 29, 2012\n * @author Andrey Belomutskiy, (c) 2012-2020\n */\n\n#pragma once\n\ntypedef void (*CommandHandler)(char *);\n\nvoid consoleOutputBuffer(const uint8_t *buf, int size);\nvoid startConsole(CommandHandler console_line_callback_p);\n"}

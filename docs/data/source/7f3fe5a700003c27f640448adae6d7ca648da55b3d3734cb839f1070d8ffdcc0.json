@@ -1,0 +1,1 @@
+{"source":"#pragma once\n\nclass HarleyAcr : public EngineModule {\npublic:\n    void updateAcr();\n\tvoid onSlowCallback() override;\n\n\tbool isActive() const;\n\nprivate:\n\tbool m_active = false;\n};\n"}

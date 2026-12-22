@@ -1,0 +1,1 @@
+{"source":"#pragma once\n\n#include \"can_sensor.h\"\n\nclass AemXSeriesEgt final : public CanSensorBase {\npublic:\n\tAemXSeriesEgt(uint8_t sensorIndex, SensorType type);\n\nprotected:\n\tvoid decodeFrame(const CANRxFrame& frame, efitick_t nowNt) override;\n};\n"}

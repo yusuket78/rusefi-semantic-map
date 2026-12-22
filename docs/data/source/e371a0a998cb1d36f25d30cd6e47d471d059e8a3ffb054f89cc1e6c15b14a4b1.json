@@ -1,0 +1,1 @@
+{"source":"#pragma once\n\n#include \"engine_module.h\"\n#include \"main_relay_generated.h\"\n\nclass MainRelayController : public EngineModule, public main_relay_s {\npublic:\n\tvoid onSlowCallback() override;\n\tbool needsDelayedShutoff() override;\n\nprivate:\n\tTimer m_lastIgnitionTime;\n};\n"}

@@ -1,0 +1,1 @@
+{"source":"// file lua_heap.h\n\n#pragma once\n\nvoid luaHeapInit();\nvoid* luaHeapAlloc(void* /*ud*/, void* optr, size_t osize, size_t nsize);\nsize_t luaHeapUsed();\nvoid luaHeapReset();\n\nvoid luaHeapPrintInfo();\n"}

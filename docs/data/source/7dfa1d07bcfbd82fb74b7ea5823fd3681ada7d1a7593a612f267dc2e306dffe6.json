@@ -1,0 +1,1 @@
+{"source":"/*\n * @file configurationWizard.cpp\n *\n * @date: nov 11, 2025\n * @author FDSoftware\n */\n\n#include \"configuration_wizard.h\"\n\nvoid ConfigurationWizard::onConfigOnStartUpOrBurn(bool isRunningOnBurn) {\n    vinStrategy(isRunningOnBurn);\n}"}

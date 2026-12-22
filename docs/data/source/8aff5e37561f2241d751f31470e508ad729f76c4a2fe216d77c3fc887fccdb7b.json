@@ -1,0 +1,1 @@
+{"source":"#include \"pch.h\"\n#include \"sensor_converter_func.h\"\n\nclass InputShaftSpeedConverter : public SensorConverter {\npublic:\n\tSensorResult convert(float frequency) const override {\n\t\treturn frequency * 60 / engineConfiguration->tcuInputSpeedSensorTeeth;\n\t}\n};\n"}

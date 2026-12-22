@@ -1,0 +1,1 @@
+{"source":"/**\n * @file    storage_sd.h\n * @brief   Storage interface to FatFS header\n *\n * @date Jul 16, 2025\n * @author Andrey Gusakov\n */\n\n#pragma once\n\nbool initStorageSD();\nbool deinitStorageSD();\n"}

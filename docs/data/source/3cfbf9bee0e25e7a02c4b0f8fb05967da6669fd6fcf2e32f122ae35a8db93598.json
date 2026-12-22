@@ -1,0 +1,1 @@
+{"source":"//\n// Created by kifir on 5/15/24.\n//\n\n#pragma once\n\nexpected<float> readGppwmChannel(gppwm_channel_e channel);\n"}

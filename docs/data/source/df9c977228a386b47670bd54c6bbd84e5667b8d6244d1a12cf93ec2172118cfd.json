@@ -1,0 +1,1 @@
+{"source":"#pragma once\n\n#include \"pch.h\"\n#include \"can.h\"\n\nvoid canDashboardTS(CanCycle cycle);\n"}

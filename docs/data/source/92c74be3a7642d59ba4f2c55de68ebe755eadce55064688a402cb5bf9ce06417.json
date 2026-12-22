@@ -1,0 +1,1 @@
+{"source":"//\n// Created by kifir on 12/20/24.\n//\n\n#include \"pch.h\"\n\n#include \"fuel_level_sensor.h\"\n\nFuelLevelSensor::FuelLevelSensor(const SensorType type, const efidur_t timeoutPeriod)\n\t: FunctionalSensorImpl(type, timeoutPeriod) {\n\tsetFunction(m_FuelLevelFunc);\n}"}

@@ -1,0 +1,1 @@
+{"source":"/*\n * @file nissan_vq.h\n *\n *  Created on: Jul 2, 2021\n * @author Andrey Belomutskiy, (c) 2012-2021\n */\n\n#pragma once\n\n#define NISSAN_VQ_CAM_OFFSET -360\n\nvoid setHellen121nissanVQ();\nvoid setHellen121nissanQR();\nvoid setHellen121nissanAltimaN16();\n\nvoid setProteusNissanVQ();"}

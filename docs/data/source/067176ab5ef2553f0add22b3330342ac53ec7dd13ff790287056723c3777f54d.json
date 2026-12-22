@@ -1,0 +1,1 @@
+{"source":"/*\n * trigger_suzuki.h\n *\n * @date Oct 4, 2021\n * @author Andrey Belomutskiy, (c) 2012-2021\n */\n\n#pragma once\n\nclass TriggerWaveform;\n\nvoid initializeSuzukiG13B(TriggerWaveform *s);\nvoid initializeSuzukiG16B(TriggerWaveform *s);\nvoid initializeSuzukiK6A(TriggerWaveform *s);\nvoid configureSuzuki36_2_2(TriggerWaveform *s);\n"}

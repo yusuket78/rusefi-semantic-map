@@ -1,0 +1,1 @@
+{"source":"/*\n * @file trigger_toyota.h\n *\n * @date Dec 14, 2015\n * @author Andrey Belomutskiy, (c) 2012-2020\n */\n\n#pragma once\n\nclass TriggerWaveform;\n\n// TT_2JZ_3_34\nvoid initialize2jzGE3_34_simulation_shape(TriggerWaveform *s);\n\nvoid initializeUzCam(TriggerWaveform *s);\n"}

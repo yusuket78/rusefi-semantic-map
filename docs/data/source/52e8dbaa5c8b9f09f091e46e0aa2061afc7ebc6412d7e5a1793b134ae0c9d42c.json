@@ -1,0 +1,1 @@
+{"source":"/**\n * @file\ttunerstudio_calibration_channel.h\n * @brief\tmaintainConstantValue implementation header\n */\n\n#pragma once\n\nvoid tsCalibrationSetData(TsCalMode mode, float value, float value2 = 0, float timeoutMs = 300);\nbool tsCalibrationIsIdle();\nvoid tsCalibrationSetIdle();\n"}

@@ -1,0 +1,1 @@
+{"source":"/*\n * @file vw_b6.h\n *\n * @date Dec 26, 2019\n * @author Andrey Belomutskiy, (c) 2012-2020\n */\n\n#pragma once\n\nvoid setMreVwPassatB6();\nvoid setProteusVwPassatB6();\n"}

@@ -1,0 +1,1 @@
+{"source":"/*\n * @file mercedes.h\n *\n * @date: Sep 17, 2021\n * @author Andrey Belomutskiy, (c) 2012-2021\n */\n\n#pragma once\n\n#include \"engine_configuration.h\"\n\nvoid setHellenMercedes128_4_cyl();\nvoid setHellenMercedes128_6_cyl();\nvoid setHellenMercedes128_8_cyl();\n"}

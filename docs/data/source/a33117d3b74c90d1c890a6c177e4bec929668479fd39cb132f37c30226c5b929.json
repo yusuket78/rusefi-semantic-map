@@ -1,0 +1,1 @@
+{"source":"/**\n * @file\terror_handling_c.h\n */\n#pragma once\n\n#ifdef __cplusplus\nextern \"C\"\n{\n#endif /* __cplusplus */\n\nvoid criticalErrorC(const char *fmt, ...);\n\n#ifdef __cplusplus\n}\n#endif /* __cplusplus */\n"}

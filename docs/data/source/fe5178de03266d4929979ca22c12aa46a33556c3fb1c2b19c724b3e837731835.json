@@ -1,0 +1,1 @@
+{"source":"#include \"hyundai_pb_canned_tables.cpp\"\n\nvoid cannedPbTables() {\n#if (IGN_LOAD_COUNT == 16) && (IGN_RPM_COUNT == 16) && (FUEL_LOAD_COUNT == 16) && (FUEL_RPM_COUNT == 16)\n\tpbcannedvvtTable1();\n\tpbcannedvvtTable2();\n\tpbcannedignitionTable();\n\tpbcannedveTable();\n\tpbcannedinjectionPhase();\n\tpbcannedlambdaTable();\n#endif\n}\n"}

@@ -1,0 +1,1 @@
+{"source":"/**\n * @file\tdodge_neon.h\n * @brief\t1995 Dodge Neon default engine configuration\n *\n * @date Dec 16, 2013\n * @author Andrey Belomutskiy, (c) 2012-2020\n */\n\n#pragma once\n#include \"engine_configuration.h\"\n\nvoid setDodgeNeon1995EngineConfiguration();\n\nvoid setDodgeNeonNGCEngineConfiguration();\n"}

@@ -1,0 +1,1 @@
+{"source":"/**\n * @file functional_sensor.cpp\n */\n\n#include \"pch.h\"\n\n#include \"functional_sensor.h\"\n\nFunctionalSensor::FunctionalSensor(const SensorType type, const efidur_t timeoutPeriod)\n\t: FunctionalSensorImpl(type, timeoutPeriod) {\n}"}
